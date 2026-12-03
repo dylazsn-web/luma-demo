@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LUMA · Estética automotriz</title>
+  <meta name="description" content="Estética automotriz: lavado detallado, pulido técnico, recubrimiento cerámico, PPF, limpieza interior y faros. Agenda por WhatsApp.">
+  <meta name="theme-color" content="#1238ff">
+  <link rel="icon" href="/luma-demo/favicon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="/luma-demo/assets/index-DmIFHmwk.js"></script>
+  <link rel="stylesheet" crossorigin href="/luma-demo/assets/index-DSUebhhC.css">
+</head>
+<body>
+  <a class="pular" href="#servicos">Saltar a los servicios</a>
+
+  <header class="nav" data-tema="azul">
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Abrir el menú</span><i></i><i></i></button>
+    <a class="nav__logo larga" href="#inicio" aria-label="LUMA, volver al inicio">LUMA</a>
+    <a class="nav__cta" href="#cotiza" data-cotiza>Cotizar</a>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Menú" hidden>
+    <ul class="menu__lista">
+      <li><a href="#servicos">Servicios</a></li>
+      <li><a href="#trabalhos">Trabajos</a></li>
+      <li><a href="#estudio">El estudio</a></li>
+      <li><a href="#avaliacoes">Reseñas</a></li>
+      <li><a href="#duvidas">Dudas</a></li>
+      <li><a href="#agendar">Agendar</a></li>
+    </ul>
+    <p class="menu__pe">Lun. a vie., 8:00 a 18:00 · Sáb., 8:00 a 13:00 · <a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp</a></p>
+  </nav>
+
+  <main>
+    <!-- Escena fija: hero → pasaje → mapa de servicios. El auto es el mismo de principio a fin (canvas .palco). -->
+    <section class="cena" id="inicio" data-cena aria-label="Inicio">
+      <div class="cena__fixa">
+        <div class="abertura" aria-hidden="true"><div class="abertura__faixa"></div></div>
+
+        <div class="hero">
+          <p class="hero__marca larga" aria-hidden="true"><span>L</span><span>U</span><span>M</span><span>A</span></p>
+          <div class="hero__vaga" aria-hidden="true"></div>
+          <div class="hero__cupula" aria-hidden="true"></div>
+          <div class="hero__texto">
+            <h1 class="hero__titulo larga">Pulido, cerámico y PPF.<br>Tu auto con brillo de nuevo.</h1>
+            <a class="botao botao--claro" href="#cotiza" data-cotiza><span>Cotiza tu auto</span><i class="botao__seta" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="mapa fundo-claro" id="servicos">
+          <div class="mapa__papel" aria-hidden="true"></div>
+          <div class="mapa__vaga" aria-hidden="true"></div>
+          <h2 class="mapa__titulo larga">Del capó<br>a la alfombra.</h2>
+          <ol class="mapa__lista" aria-label="Servicios">
+            <li class="servico" data-zona="lavagem" data-ancora="0.30,0.42" data-lado="d">
+              <h3 class="servico__nome larga">Lavado detallado</h3>
+              <p>Shampoo neutro, descontaminación de la pintura y de los rines, y secado sin rayones.</p>
+              <span class="servico__preco">desde $35.000</span>
+              <div class="servico__cambio"><svg class="servico__icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3.2 4 5.5 7.1 5.5 10a5.5 5.5 0 0 1-11 0c0-2.9 2.3-6 5.5-10Z"/><path d="M9.6 14.6a2.6 2.6 0 0 0 2.4 2.2"/></svg><p><span class="servico__antes"><small>Antes</small>Barro y polvo pegado</span><i class="servico__flecha" aria-hidden="true"></i><span class="servico__despues"><small>Después</small>Pintura limpia, sin marcas</span></p></div>
+            </li>
+            <li class="servico" data-zona="polimento" data-ancora="0.08,-0.40" data-lado="d">
+              <h3 class="servico__nome larga">Pulido técnico</h3>
+              <p>Quita rayones finos y marcas de lavado en tres etapas: corte, refinado y abrillantado.</p>
+              <span class="servico__preco">desde $120.000</span>
+              <div class="servico__cambio"><svg class="servico__icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a1.6 1.6 0 1 1 1.6 1.6A3.2 3.2 0 1 1 15.2 10.4 4.8 4.8 0 1 1 10.4 6.4 6.4 6.4 0 1 1 17.6 13.6 8 8 0 1 1 8.8 4.6"/></svg><p><span class="servico__antes"><small>Antes</small>Rayones finos y swirls</span><i class="servico__flecha" aria-hidden="true"></i><span class="servico__despues"><small>Después</small>Reflejo de espejo</span></p></div>
+            </li>
+            <li class="servico" data-zona="vitrificacao" data-ancora="-0.30,-0.10" data-lado="e">
+              <h3 class="servico__nome larga">Recubrimiento cerámico</h3>
+              <p>Capa cerámica que protege la pintura hasta por tres años y hace que el agua escurra.</p>
+              <span class="servico__preco">desde $180.000</span>
+              <div class="servico__cambio"><svg class="servico__icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 5.8v5.6c0 4.3 3 7.9 7 9.1 4-1.2 7-4.8 7-9.1V5.8L12 3Z"/><path d="m9 12 2.2 2.2L15.4 10"/></svg><p><span class="servico__antes"><small>Antes</small>Pintura expuesta al sol</span><i class="servico__flecha" aria-hidden="true"></i><span class="servico__despues"><small>Después</small>El agua resbala sola</span></p></div>
+            </li>
+            <li class="servico" data-zona="ppf" data-ancora="-0.44,0.22" data-lado="e">
+              <h3 class="servico__nome larga">PPF frontal</h3>
+              <p>Película transparente en capó, parachoques, guardafangos y espejos contra las piedritas del camino.</p>
+              <span class="servico__preco">desde $450.000</span>
+              <div class="servico__cambio"><svg class="servico__icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="12" height="15" rx="1.5"/><path d="M16 8h2.5a1.5 1.5 0 0 1 1.5 1.5V19"/><path d="M7.5 9.5h5M7.5 13h5"/></svg><p><span class="servico__antes"><small>Antes</small>Piedras que pican el capó</span><i class="servico__flecha" aria-hidden="true"></i><span class="servico__despues"><small>Después</small>Escudo transparente</span></p></div>
+            </li>
+            <li class="servico" data-zona="interior" data-ancora="-0.02,0.20" data-lado="d">
+              <h3 class="servico__nome larga">Limpieza interior</h3>
+              <p>Asientos, alfombra y techo con extractora; cuero limpio e hidratado.</p>
+              <span class="servico__preco">desde $60.000</span>
+              <div class="servico__cambio"><svg class="servico__icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3.5h4.5a1.5 1.5 0 0 1 1.5 1.6l-.6 8.4H8.6L7 5.3A1.5 1.5 0 0 1 8 3.5Z"/><path d="M6.5 13.5h10a1.5 1.5 0 0 1 1.5 1.5v1.5H6.5a1.5 1.5 0 0 1-1.5-1.5v0A1.5 1.5 0 0 1 6.5 13.5Z"/><path d="M8 16.5v4M16 16.5v4"/></svg><p><span class="servico__antes"><small>Antes</small>Manchas y mal olor</span><i class="servico__flecha" aria-hidden="true"></i><span class="servico__despues"><small>Después</small>Tapiz limpio y fresco</span></p></div>
+            </li>
+            <li class="servico" data-zona="farois" data-ancora="-0.44,-0.33" data-lado="e">
+              <h3 class="servico__nome larga">Faros</h3>
+              <p>Lijado, pulido y barniz UV: el faro amarillento vuelve a quedar transparente.</p>
+              <span class="servico__preco">desde $25.000</span>
+              <div class="servico__cambio"><svg class="servico__icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6.5C7 6.5 4 9 4 12s3 5.5 7 5.5h1.5v-11H11Z"/><path d="M15.5 8.5 20 7.5M15.5 12H20.5M15.5 15.5 20 16.5"/></svg><p><span class="servico__antes"><small>Antes</small>Faro amarillo y opaco</span><i class="servico__flecha" aria-hidden="true"></i><span class="servico__despues"><small>Después</small>Luz clara otra vez</span></p></div>
+            </li>
+          </ol>
+          <svg class="mapa__fio" aria-hidden="true"><path pathLength="1000"/><circle class="mapa__pulso" r="6"/><circle class="mapa__inicio" r="3.5"/><circle class="mapa__ponto" r="5.5"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao trabalhos" id="trabalhos" data-cena aria-labelledby="trabalhos-titulo">
+      <div class="trabalhos__fixa">
+        <p class="trabalhos__palavra larga" aria-hidden="true">Entregas</p>
+        <h2 class="trabalhos__titulo larga" id="trabalhos-titulo">Autos que<br>ya entregamos.</h2>
+        <ul class="trabalhos__trilho">
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/01"></div><figcaption><b>Toyota RAV4</b><span>Cerámico</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/02"></div><figcaption><b>Kia Sportage</b><span>Pulido técnico</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/03"></div><figcaption><b>Mazda CX-5</b><span>PPF frontal</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/04"></div><figcaption><b>Toyota Hilux</b><span>Faros</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/05"></div><figcaption><b>BMW Serie 3</b><span>Pulido y cerámico</span></figcaption></figure></li>
+          <li class="carta"><figure><div class="carta__foto" data-foto="trabalhos/06"></div><figcaption><b>Hyundai Tucson</b><span>Lavado detallado</span></figcaption></figure></li>
+        </ul>
+        <a class="botao botao--escuro trabalhos__mais" href="https://instagram.com/" target="_blank" rel="noopener"><span>Ver más en Instagram</span><i class="botao__seta" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="secao estudio" id="estudio" aria-labelledby="estudio-titulo">
+      <div class="estudio__foto" data-foto="estudio/01" role="img" aria-label="Auto negro en el estudio, bajo la luz del techo"></div>
+      <div class="estudio__legenda">
+        <p class="estudio__rotulo">El estudio</p>
+        <h2 class="estudio__titulo larga" id="estudio-titulo">Cabina cerrada,<br>luz de revisión.</h2>
+        <p class="estudio__texto">El auto se queda en una cabina climatizada, lejos del polvo y del sol, de principio a fin. Sigues el avance por WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="secao parede" id="avaliacoes" aria-labelledby="parede-titulo">
+      <div class="parede__topo">
+        <h2 class="parede__titulo larga" id="parede-titulo">Nos confiaron<br>su auto.</h2>
+        <p class="parede__nota">Reseñas de ejemplo</p>
+      </div>
+      <ul class="parede__mural">
+        <li class="polaroide" style="--x: 1%; --y: 2%; --r: -2deg"><div class="polaroide__foto" data-foto="parede/01"></div><p>Le hicieron pulido al Swift y le sacaron todas las marcas del autolavado. Quedó como recién salido de la automotora.</p><b>Francisca<span>Suzuki Swift</span></b></li>
+        <li class="polaroide" style="--x: 35%; --y: 0%; --r: 2deg"><div class="polaroide__foto" data-foto="parede/02"></div><p>Le puse cerámico hace un año y el agua todavía escurre como el primer día.</p><b>Matías<span>Mazda 3</span></b></li>
+        <li class="polaroide" style="--x: 69%; --y: 4%; --r: -3deg"><div class="polaroide__foto" data-foto="parede/03"></div><p>Mandé fotos por WhatsApp, me cotizaron en media hora y me entregaron la camioneta el día acordado.</p><b>Javiera<span>Toyota RAV4</span></b></li>
+        <li class="polaroide" style="--x: 15%; --y: 53%; --r: 3deg"><div class="polaroide__foto" data-foto="parede/04"></div><p>Voy seguido al campo por camino de ripio y con el PPF el capó sigue sin un rayón.</p><b>Felipe<span>Kia Sportage</span></b></li>
+        <li class="polaroide" style="--x: 49%; --y: 51%; --r: -2.5deg"><div class="polaroide__foto" data-foto="parede/05"></div><p>La limpieza interior le sacó hasta el olor del perro. Por dentro parece nuevo.</p><b>Constanza<span>Mazda CX-5</span></b></li>
+        <li class="polaroide" style="--x: 79%; --y: 55%; --r: 2.5deg"><div class="polaroide__foto" data-foto="parede/06"></div><p>Los faros estaban amarillos y opacos. Quedaron transparentes y de noche se ve mucho mejor.</p><b>Rodrigo<span>Hyundai Tucson</span></b></li>
+      </ul>
+      <p class="parede__dica" aria-hidden="true">Arrastra las fotos</p>
+    </section>
+
+    <section class="secao duvidas fundo-claro" id="duvidas" aria-labelledby="duvidas-titulo">
+      <h2 class="duvidas__titulo larga" id="duvidas-titulo">Dudas</h2>
+      <div class="duvidas__lista">
+        <details class="duvida"><summary><span>¿Cuánto tiempo se queda el auto en el estudio?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>El lavado detallado y la limpieza interior quedan listos el mismo día. El pulido y el cerámico llevan de dos a tres días, y el PPF frontal, de dos a cuatro, porque la película necesita tiempo para asentarse.</p></div></details>
+        <details class="duvida"><summary><span>¿Cuánto dura el cerámico?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>De uno a tres años, según el producto elegido y el cuidado al lavar. Entregamos el auto con la guía de mantenimiento y revisamos la capa cada seis meses.</p></div></details>
+        <details class="duvida"><summary><span>¿El pulido quita todos los rayones?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Quita los rayones finos, las marcas de lavado y la oxidación. El rayón que pasó el barniz (se siente con la uña) solo sale con retoque de pintura; te avisamos antes de empezar.</p></div></details>
+        <details class="duvida"><summary><span>¿Recogen y entregan el auto?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Sí, con cita y con seguro durante el trayecto. La tarifa depende de la distancia y va incluida en la cotización.</p></div></details>
+        <details class="duvida"><summary><span>¿Cómo pido una cotización?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Manda fotos del auto por WhatsApp con el modelo y el año. Te respondemos con el precio y la fecha el mismo día; la evaluación en el estudio es gratuita.</p></div></details>
+        <details class="duvida"><summary><span>¿Qué formas de pago aceptan?</span><i aria-hidden="true"></i></summary><div class="duvida__resposta"><p>Efectivo, transferencia, débito y tarjeta de crédito con hasta 10 meses sin intereses en servicios de más de US$ 300.</p></div></details>
+      </div>
+    </section>
+
+    <section class="fecho" id="agendar" data-fecho aria-labelledby="fecho-titulo">
+      <div class="fecho__card">
+        <h2 class="fecho__titulo larga" id="fecho-titulo"><span>Tu auto</span> <span>se merece</span> <span>este brillo.</span></h2>
+        <div class="fecho__vaga" aria-hidden="true"></div>
+        <div class="fecho__acoes">
+          <a class="botao botao--claro" href="#cotiza" data-cotiza><span>Cotiza tu auto</span><i class="botao__seta" aria-hidden="true"></i></a>
+          <p>Evaluación gratuita en el estudio</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="secao rodape">
+    <div class="rodape__grade">
+      <div class="rodape__marca">
+        <p class="larga">LUMA</p>
+        <p>Estética automotriz. Pulido, cerámico, PPF y limpieza interior con cita previa.</p>
+      </div>
+      <div><h3>Servicios</h3><ul><li><a href="#servicos">Lavado detallado</a></li><li><a href="#servicos">Pulido técnico</a></li><li><a href="#servicos">Recubrimiento cerámico</a></li><li><a href="#servicos">PPF frontal</a></li><li><a href="#servicos">Limpieza interior</a></li></ul></div>
+      <div><h3>Estudio</h3><p>Calle de las Acacias 480<br>Bodega 3</p><p>Lun. a vie., 8:00 a 18:00<br>Sáb., 8:00 a 13:00</p></div>
+      <div><h3>Contacto</h3><ul><li><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li><li><a href="mailto:contacto@luma.cl">contacto@luma.cl</a></li></ul></div>
+    </div>
+    <div class="rodape__fim">
+      <p>© 2026 LUMA Estética Automotriz</p>
+      <p>Modelo 3D: <a href="https://sketchfab.com/3d-models/aston-martin-db11-0ce56f01b1ff40b3a4e36bc56873dbc7" target="_blank" rel="noopener">“Aston Martin db11”</a>, de <a href="https://sketchfab.com/BlackSnow02" target="_blank" rel="noopener">Black Snow</a>, licencia <a href="http://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY 4.0</a></p>
+    </div>
+    <p class="rodape__nome larga" aria-hidden="true">LUMA</p>
+  </footer>
+
+  <canvas class="palco" aria-hidden="true"></canvas>
+
+  <dialog class="cz" id="cotiza" aria-labelledby="cz-titulo" data-lenis-prevent>
+    <div class="cz-cabeza"><h2 id="cz-titulo">Cotiza tu auto</h2><button class="cz-cerrar" type="button" aria-label="Cerrar">×</button></div>
+    <div class="cz-progreso" aria-hidden="true"><i></i></div>
+    <div class="cz-cuerpo">
+      <section class="cz-paso" data-paso="servicio"><h3>¿Qué necesita tu auto?</h3><p>Puedes elegir más de uno.</p><div class="cz-grilla" data-cz="servicios"></div></section>
+      <section class="cz-paso" data-paso="tamano" hidden><h3>¿De qué tamaño es?</h3><p>Un auto más grande lleva más horas de trabajo.</p><div class="cz-grilla" data-cz="tamanos"></div></section>
+      <section class="cz-paso" data-paso="pintura" hidden><h3>¿Cómo está la pintura?</h3><p>Pásale la uña: si se siente, es marcada.</p><div class="cz-grilla" data-cz="pinturas"></div></section>
+      <section class="cz-paso" data-paso="fecha" hidden><h3>¿Cuándo lo traes?</h3><p>Te confirmamos el bloque por WhatsApp.</p><div class="cz-grilla cz-grilla--dias" data-cz="dias"></div><h4>Bloque</h4><div class="cz-grilla" data-cz="bloques"></div></section>
+      <section class="cz-paso" data-paso="datos" hidden><h3>¿A nombre de quién?</h3><p>Para saber qué auto llega.</p>
+        <label class="cz-campo"><span>Tu nombre</span><input name="nombre" type="text" autocomplete="given-name"></label>
+        <label class="cz-campo"><span>Marca y modelo del auto</span><input name="auto" type="text" autocomplete="off"></label></section>
+      <section class="cz-paso" data-paso="resumen" hidden><h3>Así le llega al taller</h3><p>Se abre WhatsApp con el mensaje listo. Nada sale hasta que tú lo envíes.</p>
+        <div class="cz-wa"><small>Para: LUMA</small><p class="cz-burbuja"></p></div>
+        <a class="botao botao--escuro cz-enviar" href="https://wa.me/" target="_blank" rel="noopener"><span>Enviar por WhatsApp</span><i class="botao__seta" aria-hidden="true"></i></a></section>
+      <p class="cz-error" role="alert"></p>
+    </div>
+    <div class="cz-pie">
+      <div class="cz-total"><small>Total estimado</small><b aria-live="polite">$0</b><span class="cz-legal">Precio final después de ver el auto</span></div>
+      <div class="cz-acciones"><button class="cz-btn cz-volver" type="button" hidden>Volver</button><button class="cz-btn cz-siguiente" type="button">Siguiente</button></div>
+    </div>
+  </dialog>
+</body>
+</html>
